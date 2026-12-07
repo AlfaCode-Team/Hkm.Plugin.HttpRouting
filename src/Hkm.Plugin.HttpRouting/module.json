@@ -1,0 +1,17 @@
+{
+  "name": "httprouting",
+  "version": "1.0.0",
+  "solves": "http.routing",
+  "type": "module",
+
+  "description": "Matches a method and path to a handler, with typed path parameters and host grouping.",
+
+  "requires": ["http.protocol"],
+  "exposes": ["IRouteTable", "RouteBuilder"],
+
+  "config": [
+    { "key": "ROUTE_TRAILING_SLASH", "default": "strict" },
+    { "key": "ROUTE_METHOD_NOT_ALLOWED", "type": "bool", "default": false },
+    { "key": "ROUTE_HEAD_FALLBACK", "type": "bool", "default": true }
+  ]
+}
